@@ -6,5 +6,5 @@ List of meetings held and planned:
 
 ## Past Meetings
 
-* Wednesday, 26 April 2017 ([Agenda](http://lists.w3.org/Archives/Public/public-opentrack/2017Apr/0008.html)) ([Minutes](../Meeting-2017-04-17))
+* Wednesday, 26 April 2017 ([Agenda](http://lists.w3.org/Archives/Public/public-opentrack/2017Apr/0008.html)) ([Minutes](./Meeting-2017-04-17))
 
