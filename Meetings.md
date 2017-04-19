@@ -1,5 +1,3 @@
-# Meetings 
-
 List of meetings held and planned:
 
 ## Next Meetings
