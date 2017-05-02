@@ -2,7 +2,7 @@ List of meetings held and planned:
 
 ## Next Meetings
 
-* (Wed 3 May 2017?) [TBC]
+* [[Wed 3 May 2017|Meeting-2017-05-03]]
 
 ## Past Meetings
 
