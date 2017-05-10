@@ -2,11 +2,12 @@ List of meetings held and planned:
 
 ## Next Meetings
 
-* [[Wed 10 May 2017|Meeting-2017-05-10]]
+* [[Wed 17 May 2017|Meeting-2017-05-17]]
 
 
 ## Past Meetings
 
+* [[Wed 10 May 2017|Meeting-2017-05-10]]
 * [[Wed 3 May 2017|Meeting-2017-05-03]]
 * [[Wed 26 April 2017|Meeting-2017-04-26]] ([minutes](https://www.w3.org/2017/04/26-opentrack-minutes.html))
 * [[Wed 19 April 2017|Meeting-2017-04-19]] ([agenda](http://lists.w3.org/Archives/Public/public-opentrack/2017Apr/0008.html), [minutes](./Meeting-2017-04-17))
