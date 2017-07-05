@@ -1,10 +1,12 @@
 List of meetings held and planned:
 
 ## Next Meeting
-* [[Wed 05 July 2017|Meeting-2017-07-05]]
+
+* [[Wed 12 July 2017|Meeting-2017-07-12]]
 
 ## Past Meetings
 
+* [[Wed 05 July 2017|Meeting-2017-07-05]]
 * [[Wed 28 June 2017|Meeting-2017-06-28]]
 * [[Wed 21 June 2017|Meeting-2017-06-21]]
 * [[Wed 14 June 2017|Meeting-2017-06-14]]
