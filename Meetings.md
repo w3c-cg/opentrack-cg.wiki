@@ -2,7 +2,7 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* [[Wed 4 October 2017|Meeting-2017-10-04 (F2F in Portugal)]]
+* [[F2F in Portugal|Meeting-2017-10-04]]
 
 ## Past Meetings
 
