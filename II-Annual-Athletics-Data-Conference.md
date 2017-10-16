@@ -1,14 +1,12 @@
 
-<mark>Draft in development</mark>
-
-## AthTech (http://athtech.run)
+## Face-to-face meeting at AthTech (http://athtech.run)
 
 Algarve, Portugal
-5-6 October 2017
+4th October 2017 - 15:00-18:00 
 
 Organisers: 
 * [European Athletics](http://european-athletics.org)
-* OpenTrack
+* Reportlab
 * Algarve association
 * CTIC/W3C Spain Office
 
@@ -34,57 +32,25 @@ We consider the sport of *Athletics* as a broad concept, including track and fie
 
 Discussions will take into account previous efforts to represent sports information: [BBC Sports Ontology](http://www.bbc.co.uk/ontologies/sport), [IOC ODF](http://odf.olympictech.org/), [IPTC](http://dev.iptc.org/SportsML), and [Schema.org](http://schema.org). Also the experiences of key players in competition management in terms of Information Technologies. The outcome of the conference will serve to define the final version of the [OpenTrack Vocabulary](https://w3c.github.io/opentrack-cg/spec/model/), developed by the [W3C OpenTrack Community Group](https://www.w3.org/community/opentrack/).
 
-### Come and participate 
+### Face-to-face Meeting
 
-Anyone is invited to take part in the discussions. Some of the conversations will be technical and centred on IT (data, schemas, formats, models, etc.) but addressed to a broad public. Although a basic knowledge of technology is required, most of the sessions are suitable for higher level profiles. Experts in competition management (entries, results, and participation in general), sports journalists, statisticians, designers, developers, and data enthusiasts are invited to join us.
+* ~20 attendees in the room. Some of them never heard about W3C neither Opentrack.
+* [Intro project (Martin + Andy)]
+* [Status of the OpenTrack works (presentation Martin)]
+* [ReportLab's schemes (presentation Andy)]
+* ["OpenTrack Linked Data" Vs "OpenTrack Lite"]
+* [Countries in Linked Data (Proposal Martin)]
+* [Creation of purl.org/athletics to achieve persistence of URIs]
+* [Taxonomies (definition, repository, etc.)]
+* [Tools needed]
+* [Next steps]
 
-The event is <mark>@@@open and free of charge</mark>. In case you want to attend please send us an expression of interest. In case you want to **give a talk**, **submit a poster** or **present a demo in our exhibition area**, you can specify it on the [registration form]. 
+Issues during the meeting:
+* Distance & mass should accept any measurement unit to be universal
+* Categories in youth sports are represented by the year of birth, not age.
+* Result status within the competition is different than the status of competition (to check wording).
+* To add a new descriptive field for Disqualification reasons (i.e., IAAF's Article no.)
+* To add a new Country/Area field for NR.
 
-### Dates
 
-4-6 October 2017
-
-### Venue
-
-The conference will be held at the IAAF High-Performance Training Centre, situated in an area of vast natural beauty on the border between Spain and Portugal where athletes such as Erki Nool, Gabriela Szabo, Paula Radcliff and Wilson Kipketer have trained.
-
-Complexo Desportivo
-Vila Real de Santo António, 8900 
-Portugal 
-
-[map](https://goo.gl/maps/cGbd36qy9462) 
-
-@@@ More Information about the venue
-
-### Agenda
-
-### Wed, 4th October
-
-| Time | Activity |
-| ---- | -------- |
-| 15:00 - 18:00 | **W3C OpenTrack CG Workshop**: Technical discussion on the work developed by the W3C OpenTrack CG. |
-
-### Thu, 5th October
-
-| Time | Activity |
-| ---- | -------- |
-| 07:00 - 08:00 | Morning run |
-| 09:15 - 09:30 | Welcome (EA + Algarve representatives) |
-| 09:30 - 13:00 | **Federation management and athlete data**: Reference Data; Athlete membership systems; Data protection and privacy |
-| 13:00 - 14:00 | Lunch |
-| 14:00 - 18:00 | **Competition**: Scheduling; Entries (team and individual); Competition organisation; In-competition; Distribution of results |
-| 19:00 - 21:00 | Official dinner |
-
-### Fri, 6th October
-
-| Time | Activity |
-| ---- | -------- |
-| 07:00 - 08:00 | Morning run |
-| 09:30 - 13:00 | **Results**: Standard; Validation; Display and statistics |
-| 13:00 - 14:00 | Lunch |
-| 14:00 - 18:00 | **Competition**: Scheduling; Entries (team and individual); Competition organisation; In-competition; Distribution of results |
-| 19:00 - 21:00 | Official dinner |
-
-### Exhibition/Demo area
-
-Booths and tables to show and present products and services will be available during breaks. In case you want to have a space reserved, please let us know (@@@form).   
+ 
