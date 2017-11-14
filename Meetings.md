@@ -2,10 +2,11 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* [[Wed 8 November 2017|Meeting-2017-11-08]]
+* [[Wed 14 November 2017|Meeting-2017-11-14]]
 
 ## Past Meetings
 
+* [[Wed 8 November 2017|Meeting-2017-11-08]]
 * [[Wed 25 October 2017|Meeting-2017-10-25]]
 * [[Wed 18 October 2017|Meeting-2017-10-18]]
 * [F2F in Portugal|Meeting-2017-10-04](https://github.com/w3c/opentrack-cg/wiki/II-Annual-Athletics-Data-Conference#face-to-face-meeting)
