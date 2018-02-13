@@ -2,7 +2,7 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* [[Wed 07 February 2018|Meeting-2018-02-07]]
+* [[Wed 14 February 2018|Meeting-2018-02-14]]
 
 ## Past Meetings
 
