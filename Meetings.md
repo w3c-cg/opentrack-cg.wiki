@@ -2,10 +2,11 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* [[Wed 19 Jun 2018|Meeting-2018-06-19]]
+* [[Wed 04 Jul 2018|Meeting-2018-07-04]]
 
 ## Past Meetings
 
+* [[Wed 19 Jun 2018|Meeting-2018-06-19]] (cancelled)
 * [[Wed 6 Jun 2018|Meeting-2018-06-06]]
 * [[Wed 9 May 2018|Meeting-2018-05-09]] (cancelled)
 * [[Wed 25 April 2018|Meeting-2018-04-25]]
