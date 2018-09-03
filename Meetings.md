@@ -2,11 +2,12 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* [[Wed 04 Jul 2018|Meeting-2018-07-04]]
+* [[Wed 05 Sep 2018|Meeting-2018-08-05]]
 * [[TPAC (Tue 23 Oct 2018)|Meeting-2018-10-23-TPAC]]
 
 ## Past Meetings
 
+* [[Wed 04 Jul 2018|Meeting-2018-07-04]]
 * [[Wed 19 Jun 2018|Meeting-2018-06-19]] (cancelled)
 * [[Wed 6 Jun 2018|Meeting-2018-06-06]]
 * [[Wed 9 May 2018|Meeting-2018-05-09]] (cancelled)
