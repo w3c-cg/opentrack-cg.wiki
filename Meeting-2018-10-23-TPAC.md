@@ -17,9 +17,9 @@ Cité Centre de Congrès de Lyon
 
 ## Agenda
 
-[ ] Revision of current work
-[ ] URIs to identify vocabularies, entities, etc.
-[ ] Validation of the model
-[ ] Next steps
+* Revision of current work
+* URIs to identify vocabularies, entities, etc.
+* Validation of the model
+* Next steps
 
 
