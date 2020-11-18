@@ -2,10 +2,11 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* [[Wed 09 Jan 2019|Meeting-2019-01-09]]
+* Fill [the doodle poll](https://doodle.com/poll/u6p2vgh2rxnig9vy?utm_source=poll&utm_medium=link) with your preferences
 
 ## Past Meetings
 
+* [[Wed 18 Nov 2019|Meeting-2020-11-18]]
 * Wed 12 Dec 2018 (Cancelled)
 * [[Wed 28 Nov 2018|Meeting-2018-11-28]]
 * [[TPAC (Tue 23 Oct 2018)|Meeting-2018-10-23-TPAC]]
