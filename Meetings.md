@@ -2,7 +2,7 @@ List of meetings held and planned:
 
 ## Next Meeting
 
-* Fill [the doodle poll](https://doodle.com/poll/u6p2vgh2rxnig9vy?utm_source=poll&utm_medium=link) with your preferences
+* [[Wed 18 Jan 2019|Meeting-2021-01-18]]
 
 ## Past Meetings
 
