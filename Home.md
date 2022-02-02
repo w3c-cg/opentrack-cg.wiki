@@ -9,4 +9,4 @@ According to the [Community and Business Group process](https://www.w3.org/commu
 
 In order to offer a balanced participation due to different potential barriers for participants (timezones, agenda overlapping, etc.) the CG will try to minimize the impact of meetings, fostering a more asynchronous communication using the mailing list.  
 
-[[Next and past meetings|Meetings]]
+[[Previous and upcoming meetings|Meetings]]
