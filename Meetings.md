@@ -2,10 +2,11 @@ List of meetings held and planned:
 
 ## Upcoming Meetings
 
-* [[Wed 04 May 2022|Meeting-2022-05-04]] 
+* [[Wed 08 Jun 2022|Meeting-2022-06-08]] 
 
 ## Past Meetings
 
+* [[Wed 04 May 2022|Meeting-2022-05-04]] (cancelled)
 * [[Wed 06 Apr 2022|Meeting-2022-04-06]] (cancelled)
 * [[Wed 09 Mar 2022|Meeting-2022-03-09]] 
 * [[Tue 08 Feb 2022|Meeting-2022-02-08]] 
